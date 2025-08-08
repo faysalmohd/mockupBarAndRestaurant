@@ -1,0 +1,203 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    margin: 0px;
+    padding: 0px;
+    min-width: 620px;
+    color: black;
+}
+header{
+    width: 100%;
+    height: auto;
+    background-color: #c4ecff;
+    padding: 0px;
+    margin-top: 0%;
+    overflow: hidden;
+    position: sticky;
+    top: 0;
+    box-shadow: 1px 2px 5px rgb(173, 173, 173);
+}
+li{
+    display: inline-block;
+    font-size: 17px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(0, 136, 255);
+}
+ul{
+    text-align: center;
+    padding: 20px;
+    margin: 0px;  
+}
+a{
+    padding: 0px 15px;
+    cursor: pointer;
+    text-decoration: none;
+}
+a:hover{
+    color: white;
+    border: 1px solid snow;
+    padding: 5px 18px;
+    border-radius: 6px;
+    background-color: rgb(24, 147, 255);
+    box-shadow: 2px 2px 3px rgba(35, 112, 255, 0.418);
+    transition-duration: 0.25s;
+}
+a:visited{
+    color: rgb(0,147,255);
+}
+a:visited:hover{
+    color: white;
+    border: 1px solid snow;
+    padding: 5px 18px;
+    border-radius: 6px;
+    background-color: rgb(24, 147, 255);
+    box-shadow: 2px 2px 3px rgba(35, 112, 255, 0.418);
+    transition-duration: 0.25s;
+}
+
+#logo{
+    display: block;
+    margin: 0px auto;
+    width: 70%;
+    padding-bottom: 20px;
+    padding-top: 30px;
+
+}
+.material-symbols-rounded {
+    font-variation-settings:
+    'FILL' 1,
+    'wght' 100,
+    'GRAD' -25,
+    'opsz' 48;
+}
+button{
+    border: none;
+    background-color: inherit;
+    float: right;
+    padding-right: 2%;
+    padding-top: 0.25%;
+    width: 15px;
+    cursor: pointer;
+}
+button:hover{
+    text-shadow: 3px 3px 3px rgba(35, 112, 255, 0.418);
+}
+#lil{
+    color: rgb(24, 147, 255);
+    padding-bottom: 15px;
+}
+.lili{
+    color: rgb(0, 109, 204);
+    font-size: 25px;
+    margin: 0px 5px 0px auto;
+    text-shadow: 2px 2px 2px grey;
+}
+.card{
+    width: 100%;
+    min-width: 230px;
+    max-width: 250px;
+    height: 380px;
+    background-color: #c4ecff;
+    display: inline-block;
+    cursor: pointer;
+    margin: 0px 3px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    font-family: 'Oswald', sans-serif;
+}
+.products{
+    margin: 2% 10%;
+}
+.card_img{
+    width: 100%;
+    height: 220px;
+    border-radius: 6px 6px 0px 0px;
+}
+.card:hover{
+    box-shadow: 2px 2px 5px grey;
+}
+.mySlides{
+    width: 60%;
+    max-width: 65%;
+    max-height: 400px;
+    display: block;
+    margin: 2% auto;
+}
+.ads{
+    margin: 1% 0% 2% 0%;
+}
+.fec{
+    background-color: #c4ecff;
+    height: 30px;
+    width: 100%;
+    margin-top: 5%;
+    margin-bottom: 0px;
+    text-align: center;
+    padding-top: 5px;
+    box-shadow: 0px -1px 5px rgb(173, 173, 173);
+}
+p{
+    margin: 0px;
+    padding-top: 0.3%;
+    color: black;
+}
+.description{
+    font-size: 18px;
+    margin: 5px auto 25px 7px;
+}
+.delivery{
+    float: left;
+    padding: 0px;
+}
+p.delivery{
+    padding-top: 5px;
+}
+.space{
+    margin-top: 10px;
+    padding-bottom: 10px;
+}
+.checked {
+    color: orange;
+    
+}
+.star{
+    margin: 10px 10px 20px auto;
+    padding: 0px;
+    clear: both;
+}
+span{
+    margin: 0px;
+    padding: 0px;
+}
+.wel_gift{
+    font-size: 12px;
+    color: rgb(29, 70, 255);
+}
+.fa{
+    text-shadow: 2px 2px 2px grey;
+}
+.strike{
+    text-decoration: line-through;
+    padding-right: 5px;
+    font-size: 15px;
+    margin: 2px auto auto auto;
+}
+.offer{
+    color: red;
+
+}
+#mySlides{
+    scroll-margin: 500px;
+}
+#pizza, #wraps, #biryani, #kebab, #pita,
+#pasta, #burger, #desert, #fruits, #drinks{
+    scroll-margin: 70px;
+}
+.day_offer{
+    float: right;
+    font-size: 12px;
+    margin: 4px 10px auto auto;
+    color:rgb(29, 70, 255)
+}
+
